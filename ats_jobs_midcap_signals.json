@@ -1,6 +1,6 @@
 [
   {
-    "captured_at": "2026-12-02T23:22:17.324013",
+    "captured_at": "2026-12-04T02:32:38.690446",
     "segment": "midcap",
     "source_channel": "ats_jobs",
     "source_type": "error",
@@ -16,7 +16,7 @@
     "notes": "greenhouse fetch error"
   },
   {
-    "captured_at": "2026-12-02T23:22:17.451963",
+    "captured_at": "2026-12-04T02:32:38.752261",
     "segment": "midcap",
     "source_channel": "ats_jobs",
     "source_type": "error",
@@ -32,7 +32,7 @@
     "notes": "greenhouse fetch error"
   },
   {
-    "captured_at": "2026-12-02T23:22:17.533557",
+    "captured_at": "2026-12-04T02:32:38.817762",
     "segment": "midcap",
     "source_channel": "ats_jobs",
     "source_type": "error",
@@ -48,7 +48,7 @@
     "notes": "greenhouse fetch error"
   },
   {
-    "captured_at": "2026-12-02T23:22:17.630318",
+    "captured_at": "2026-12-04T02:32:38.876599",
     "segment": "midcap",
     "source_channel": "ats_jobs",
     "source_type": "error",
@@ -64,7 +64,7 @@
     "notes": "greenhouse fetch error"
   },
   {
-    "captured_at": "2026-12-02T23:22:17.762569",
+    "captured_at": "2026-12-04T02:32:38.940133",
     "segment": "midcap",
     "source_channel": "ats_jobs",
     "source_type": "job_posting",
@@ -85,7 +85,27 @@
     "ai_related": true
   },
   {
-    "captured_at": "2026-12-02T23:22:17.765413",
+    "captured_at": "2026-12-04T02:32:38.942166",
+    "segment": "midcap",
+    "source_channel": "ats_jobs",
+    "source_type": "job_posting",
+    "geo_primary": "India",
+    "india_relevance": "High",
+    "org_name": "Groww",
+    "industry": "",
+    "role_or_skill_hint": "",
+    "title": "Associate - Influencer Marketing",
+    "snippet": "&lt;div&gt;&lt;strong&gt;About Groww:&lt;/strong&gt;&lt;/div&gt; &lt;div&gt;We are a passionate group of people focused on making financial services accessible to every Indian through a multi-product platform. Each day, we help millions of customers take charge of their financial journey. Customer o",
+    "link": "https://job-boards.eu.greenhouse.io/groww/jobs/5056757101",
+    "evidence_weight": 5,
+    "notes": "greenhouse; location=Bengaluru-VTP, India; team=Growth; created_at=2026-12-02T23:28:34-05:00",
+    "skill_hits": [
+      "design"
+    ],
+    "ai_related": true
+  },
+  {
+    "captured_at": "2026-12-04T02:32:38.943362",
     "segment": "midcap",
     "source_channel": "ats_jobs",
     "source_type": "job_posting",
@@ -105,7 +125,7 @@
     "ai_related": true
   },
   {
-    "captured_at": "2026-12-02T23:22:17.766886",
+    "captured_at": "2026-12-04T02:32:38.944434",
     "segment": "midcap",
     "source_channel": "ats_jobs",
     "source_type": "job_posting",
@@ -125,7 +145,7 @@
     "ai_related": true
   },
   {
-    "captured_at": "2026-12-02T23:22:17.768327",
+    "captured_at": "2026-12-04T02:32:38.945413",
     "segment": "midcap",
     "source_channel": "ats_jobs",
     "source_type": "job_posting",
@@ -145,7 +165,7 @@
     "ai_related": true
   },
   {
-    "captured_at": "2026-12-02T23:22:17.770519",
+    "captured_at": "2026-12-04T02:32:38.946868",
     "segment": "midcap",
     "source_channel": "ats_jobs",
     "source_type": "job_posting",
@@ -165,28 +185,7 @@
     "ai_related": true
   },
   {
-    "captured_at": "2026-12-02T23:22:17.772024",
-    "segment": "midcap",
-    "source_channel": "ats_jobs",
-    "source_type": "job_posting",
-    "geo_primary": "India",
-    "india_relevance": "High",
-    "org_name": "Groww",
-    "industry": "",
-    "role_or_skill_hint": "",
-    "title": "Procurement Specialist",
-    "snippet": "&lt;div&gt;&lt;strong&gt;About Groww:&lt;/strong&gt;&lt;/div&gt; &lt;div&gt;We are a passionate group of people focused on making financial services accessible to every Indian through a multi-product platform. Each day, we help millions of customers take charge of their financial journey. Customer o",
-    "link": "https://job-boards.eu.greenhouse.io/groww/jobs/4980317101",
-    "evidence_weight": 5,
-    "notes": "greenhouse; location=Bengaluru-VTP, India; team=Finance; created_at=2026-10-14T11:07:00-04:00",
-    "skill_hits": [
-      "design",
-      "evaluation"
-    ],
-    "ai_related": true
-  },
-  {
-    "captured_at": "2026-12-02T23:22:17.774356",
+    "captured_at": "2026-12-04T02:32:38.947868",
     "segment": "midcap",
     "source_channel": "ats_jobs",
     "source_type": "job_posting",
@@ -206,7 +205,7 @@
     "ai_related": true
   },
   {
-    "captured_at": "2026-12-02T23:22:17.775792",
+    "captured_at": "2026-12-04T02:32:38.948814",
     "segment": "midcap",
     "source_channel": "ats_jobs",
     "source_type": "job_posting",
@@ -226,7 +225,7 @@
     "ai_related": true
   },
   {
-    "captured_at": "2026-12-02T23:22:17.777080",
+    "captured_at": "2026-12-04T02:32:38.949666",
     "segment": "midcap",
     "source_channel": "ats_jobs",
     "source_type": "job_posting",
@@ -247,7 +246,7 @@
     "ai_related": true
   },
   {
-    "captured_at": "2026-12-02T23:22:18.030766",
+    "captured_at": "2026-12-04T02:32:39.053797",
     "segment": "midcap",
     "source_channel": "ats_jobs",
     "source_type": "error",
@@ -263,7 +262,7 @@
     "notes": "lever fetch error"
   },
   {
-    "captured_at": "2026-12-02T23:22:18.285883",
+    "captured_at": "2026-12-04T02:32:39.326691",
     "segment": "midcap",
     "source_channel": "ats_jobs",
     "source_type": "error",
@@ -279,7 +278,7 @@
     "notes": "lever fetch error"
   },
   {
-    "captured_at": "2026-12-02T23:22:18.549116",
+    "captured_at": "2026-12-04T02:32:39.341870",
     "segment": "midcap",
     "source_channel": "ats_jobs",
     "source_type": "error",
@@ -295,7 +294,7 @@
     "notes": "lever fetch error"
   },
   {
-    "captured_at": "2026-12-02T23:22:18.806330",
+    "captured_at": "2026-12-04T02:32:39.405289",
     "segment": "midcap",
     "source_channel": "ats_jobs",
     "source_type": "error",
@@ -311,7 +310,7 @@
     "notes": "lever fetch error"
   },
   {
-    "captured_at": "2026-12-02T23:22:19.031723",
+    "captured_at": "2026-12-04T02:32:39.420600",
     "segment": "midcap",
     "source_channel": "ats_jobs",
     "source_type": "error",
