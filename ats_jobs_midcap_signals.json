@@ -1,6 +1,6 @@
 [
   {
-    "captured_at": "2026-12-07T10:32:19.312039",
+    "captured_at": "2026-12-08T12:22:39.707546",
     "segment": "midcap",
     "source_channel": "ats_jobs",
     "source_type": "error",
@@ -16,7 +16,7 @@
     "notes": "greenhouse fetch error"
   },
   {
-    "captured_at": "2026-12-07T10:32:19.364594",
+    "captured_at": "2026-12-08T12:22:39.770881",
     "segment": "midcap",
     "source_channel": "ats_jobs",
     "source_type": "error",
@@ -32,7 +32,7 @@
     "notes": "greenhouse fetch error"
   },
   {
-    "captured_at": "2026-12-07T10:32:19.418314",
+    "captured_at": "2026-12-08T12:22:39.828551",
     "segment": "midcap",
     "source_channel": "ats_jobs",
     "source_type": "error",
@@ -48,7 +48,7 @@
     "notes": "greenhouse fetch error"
   },
   {
-    "captured_at": "2026-12-07T10:32:19.490594",
+    "captured_at": "2026-12-08T12:22:39.895104",
     "segment": "midcap",
     "source_channel": "ats_jobs",
     "source_type": "error",
@@ -64,7 +64,7 @@
     "notes": "greenhouse fetch error"
   },
   {
-    "captured_at": "2026-12-07T10:32:19.570987",
+    "captured_at": "2026-12-08T12:22:39.990430",
     "segment": "midcap",
     "source_channel": "ats_jobs",
     "source_type": "job_posting",
@@ -85,7 +85,7 @@
     "ai_related": true
   },
   {
-    "captured_at": "2026-12-07T10:32:19.573632",
+    "captured_at": "2026-12-08T12:22:39.993305",
     "segment": "midcap",
     "source_channel": "ats_jobs",
     "source_type": "job_posting",
@@ -105,7 +105,7 @@
     "ai_related": true
   },
   {
-    "captured_at": "2026-12-07T10:32:19.574905",
+    "captured_at": "2026-12-08T12:22:39.994935",
     "segment": "midcap",
     "source_channel": "ats_jobs",
     "source_type": "job_posting",
@@ -125,7 +125,7 @@
     "ai_related": true
   },
   {
-    "captured_at": "2026-12-07T10:32:19.576129",
+    "captured_at": "2026-12-08T12:22:39.996415",
     "segment": "midcap",
     "source_channel": "ats_jobs",
     "source_type": "job_posting",
@@ -145,7 +145,7 @@
     "ai_related": true
   },
   {
-    "captured_at": "2026-12-07T10:32:19.577223",
+    "captured_at": "2026-12-08T12:22:39.997795",
     "segment": "midcap",
     "source_channel": "ats_jobs",
     "source_type": "job_posting",
@@ -165,7 +165,27 @@
     "ai_related": true
   },
   {
-    "captured_at": "2026-12-07T10:32:19.578876",
+    "captured_at": "2026-12-08T12:22:39.999903",
+    "segment": "midcap",
+    "source_channel": "ats_jobs",
+    "source_type": "job_posting",
+    "geo_primary": "India",
+    "india_relevance": "High",
+    "org_name": "Groww",
+    "industry": "",
+    "role_or_skill_hint": "",
+    "title": "Finance Content Writer - Mutual Funds & Wealth Advisory",
+    "snippet": "&lt;div&gt;&lt;strong&gt;About Groww:&lt;/strong&gt;&lt;/div&gt; &lt;div&gt;We are a passionate group of people focused on making financial services accessible to every Indian through a multi-product platform. Each day, we help millions of customers take charge of their financial journey. Customer o",
+    "link": "https://job-boards.eu.greenhouse.io/groww/jobs/5052631101",
+    "evidence_weight": 5,
+    "notes": "greenhouse; location=Bengaluru, India; team=Growth; created_at=2026-12-08T02:05:37-05:00",
+    "skill_hits": [
+      "design"
+    ],
+    "ai_related": true
+  },
+  {
+    "captured_at": "2026-12-08T12:22:40.001544",
     "segment": "midcap",
     "source_channel": "ats_jobs",
     "source_type": "job_posting",
@@ -185,7 +205,7 @@
     "ai_related": true
   },
   {
-    "captured_at": "2026-12-07T10:32:19.580028",
+    "captured_at": "2026-12-08T12:22:40.003006",
     "segment": "midcap",
     "source_channel": "ats_jobs",
     "source_type": "job_posting",
@@ -205,7 +225,7 @@
     "ai_related": true
   },
   {
-    "captured_at": "2026-12-07T10:32:19.581130",
+    "captured_at": "2026-12-08T12:22:40.004371",
     "segment": "midcap",
     "source_channel": "ats_jobs",
     "source_type": "job_posting",
@@ -226,7 +246,27 @@
     "ai_related": true
   },
   {
-    "captured_at": "2026-12-07T10:32:19.925692",
+    "captured_at": "2026-12-08T12:22:40.008010",
+    "segment": "midcap",
+    "source_channel": "ats_jobs",
+    "source_type": "job_posting",
+    "geo_primary": "India",
+    "india_relevance": "High",
+    "org_name": "Groww",
+    "industry": "",
+    "role_or_skill_hint": "",
+    "title": "Surveillance Associate",
+    "snippet": "&lt;div&gt;&lt;strong&gt;About Groww:&lt;/strong&gt;&lt;/div&gt; &lt;div&gt;We are a passionate group of people focused on making financial services accessible to every Indian through a multi-product platform. Each day, we help millions of customers take charge of their financial journey. Customer o",
+    "link": "https://job-boards.eu.greenhouse.io/groww/jobs/5048922101",
+    "evidence_weight": 5,
+    "notes": "greenhouse; location=Mumbai, India; team=Compliance; created_at=2026-12-08T02:36:54-05:00",
+    "skill_hits": [
+      "design"
+    ],
+    "ai_related": true
+  },
+  {
+    "captured_at": "2026-12-08T12:22:40.286787",
     "segment": "midcap",
     "source_channel": "ats_jobs",
     "source_type": "error",
@@ -242,7 +282,7 @@
     "notes": "lever fetch error"
   },
   {
-    "captured_at": "2026-12-07T10:32:20.289899",
+    "captured_at": "2026-12-08T12:22:40.585283",
     "segment": "midcap",
     "source_channel": "ats_jobs",
     "source_type": "error",
@@ -258,7 +298,7 @@
     "notes": "lever fetch error"
   },
   {
-    "captured_at": "2026-12-07T10:32:20.653618",
+    "captured_at": "2026-12-08T12:22:40.846687",
     "segment": "midcap",
     "source_channel": "ats_jobs",
     "source_type": "error",
@@ -274,7 +314,7 @@
     "notes": "lever fetch error"
   },
   {
-    "captured_at": "2026-12-07T10:32:21.005003",
+    "captured_at": "2026-12-08T12:22:41.218577",
     "segment": "midcap",
     "source_channel": "ats_jobs",
     "source_type": "error",
@@ -290,7 +330,7 @@
     "notes": "lever fetch error"
   },
   {
-    "captured_at": "2026-12-07T10:32:21.389906",
+    "captured_at": "2026-12-08T12:22:41.483530",
     "segment": "midcap",
     "source_channel": "ats_jobs",
     "source_type": "error",
