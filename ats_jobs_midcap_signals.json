@@ -1,6 +1,6 @@
 [
   {
-    "captured_at": "2026-12-08T12:22:39.707546",
+    "captured_at": "2026-12-09T13:40:11.261311",
     "segment": "midcap",
     "source_channel": "ats_jobs",
     "source_type": "error",
@@ -16,7 +16,7 @@
     "notes": "greenhouse fetch error"
   },
   {
-    "captured_at": "2026-12-08T12:22:39.770881",
+    "captured_at": "2026-12-09T13:40:11.389745",
     "segment": "midcap",
     "source_channel": "ats_jobs",
     "source_type": "error",
@@ -32,7 +32,7 @@
     "notes": "greenhouse fetch error"
   },
   {
-    "captured_at": "2026-12-08T12:22:39.828551",
+    "captured_at": "2026-12-09T13:40:11.472951",
     "segment": "midcap",
     "source_channel": "ats_jobs",
     "source_type": "error",
@@ -48,7 +48,7 @@
     "notes": "greenhouse fetch error"
   },
   {
-    "captured_at": "2026-12-08T12:22:39.895104",
+    "captured_at": "2026-12-09T13:40:11.573092",
     "segment": "midcap",
     "source_channel": "ats_jobs",
     "source_type": "error",
@@ -64,7 +64,7 @@
     "notes": "greenhouse fetch error"
   },
   {
-    "captured_at": "2026-12-08T12:22:39.990430",
+    "captured_at": "2026-12-09T13:40:11.675194",
     "segment": "midcap",
     "source_channel": "ats_jobs",
     "source_type": "job_posting",
@@ -85,7 +85,7 @@
     "ai_related": true
   },
   {
-    "captured_at": "2026-12-08T12:22:39.993305",
+    "captured_at": "2026-12-09T13:40:11.677088",
     "segment": "midcap",
     "source_channel": "ats_jobs",
     "source_type": "job_posting",
@@ -105,7 +105,7 @@
     "ai_related": true
   },
   {
-    "captured_at": "2026-12-08T12:22:39.994935",
+    "captured_at": "2026-12-09T13:40:11.678135",
     "segment": "midcap",
     "source_channel": "ats_jobs",
     "source_type": "job_posting",
@@ -125,7 +125,7 @@
     "ai_related": true
   },
   {
-    "captured_at": "2026-12-08T12:22:39.996415",
+    "captured_at": "2026-12-09T13:40:11.679092",
     "segment": "midcap",
     "source_channel": "ats_jobs",
     "source_type": "job_posting",
@@ -145,7 +145,7 @@
     "ai_related": true
   },
   {
-    "captured_at": "2026-12-08T12:22:39.997795",
+    "captured_at": "2026-12-09T13:40:11.679986",
     "segment": "midcap",
     "source_channel": "ats_jobs",
     "source_type": "job_posting",
@@ -165,7 +165,7 @@
     "ai_related": true
   },
   {
-    "captured_at": "2026-12-08T12:22:39.999903",
+    "captured_at": "2026-12-09T13:40:11.681351",
     "segment": "midcap",
     "source_channel": "ats_jobs",
     "source_type": "job_posting",
@@ -185,7 +185,29 @@
     "ai_related": true
   },
   {
-    "captured_at": "2026-12-08T12:22:40.001544",
+    "captured_at": "2026-12-09T13:40:11.682411",
+    "segment": "midcap",
+    "source_channel": "ats_jobs",
+    "source_type": "job_posting",
+    "geo_primary": "India",
+    "india_relevance": "High",
+    "org_name": "Groww",
+    "industry": "",
+    "role_or_skill_hint": "",
+    "title": "Manager - NBFC Compliance",
+    "snippet": "&lt;div&gt;&lt;strong&gt;About Groww:&lt;/strong&gt;&lt;/div&gt; &lt;div&gt;We are a passionate group of people focused on making financial services accessible to every Indian through a multi-product platform. Each day, we help millions of customers take charge of their financial journey. Customer o",
+    "link": "https://job-boards.eu.greenhouse.io/groww/jobs/5059901101",
+    "evidence_weight": 5,
+    "notes": "greenhouse; location=Bengaluru, India; team=Compliance; created_at=2026-12-09T05:17:10-05:00",
+    "skill_hits": [
+      "change management",
+      "design",
+      "sql"
+    ],
+    "ai_related": true
+  },
+  {
+    "captured_at": "2026-12-09T13:40:11.684084",
     "segment": "midcap",
     "source_channel": "ats_jobs",
     "source_type": "job_posting",
@@ -205,7 +227,7 @@
     "ai_related": true
   },
   {
-    "captured_at": "2026-12-08T12:22:40.003006",
+    "captured_at": "2026-12-09T13:40:11.685032",
     "segment": "midcap",
     "source_channel": "ats_jobs",
     "source_type": "job_posting",
@@ -225,7 +247,7 @@
     "ai_related": true
   },
   {
-    "captured_at": "2026-12-08T12:22:40.004371",
+    "captured_at": "2026-12-09T13:40:11.685909",
     "segment": "midcap",
     "source_channel": "ats_jobs",
     "source_type": "job_posting",
@@ -246,7 +268,7 @@
     "ai_related": true
   },
   {
-    "captured_at": "2026-12-08T12:22:40.008010",
+    "captured_at": "2026-12-09T13:40:11.688196",
     "segment": "midcap",
     "source_channel": "ats_jobs",
     "source_type": "job_posting",
@@ -266,7 +288,7 @@
     "ai_related": true
   },
   {
-    "captured_at": "2026-12-08T12:22:40.286787",
+    "captured_at": "2026-12-09T13:40:11.949250",
     "segment": "midcap",
     "source_channel": "ats_jobs",
     "source_type": "error",
@@ -282,7 +304,7 @@
     "notes": "lever fetch error"
   },
   {
-    "captured_at": "2026-12-08T12:22:40.585283",
+    "captured_at": "2026-12-09T13:40:12.188590",
     "segment": "midcap",
     "source_channel": "ats_jobs",
     "source_type": "error",
@@ -298,7 +320,7 @@
     "notes": "lever fetch error"
   },
   {
-    "captured_at": "2026-12-08T12:22:40.846687",
+    "captured_at": "2026-12-09T13:40:12.586686",
     "segment": "midcap",
     "source_channel": "ats_jobs",
     "source_type": "error",
@@ -314,7 +336,7 @@
     "notes": "lever fetch error"
   },
   {
-    "captured_at": "2026-12-08T12:22:41.218577",
+    "captured_at": "2026-12-09T13:40:12.840150",
     "segment": "midcap",
     "source_channel": "ats_jobs",
     "source_type": "error",
@@ -330,7 +352,7 @@
     "notes": "lever fetch error"
   },
   {
-    "captured_at": "2026-12-08T12:22:41.483530",
+    "captured_at": "2026-12-09T13:40:13.099313",
     "segment": "midcap",
     "source_channel": "ats_jobs",
     "source_type": "error",
