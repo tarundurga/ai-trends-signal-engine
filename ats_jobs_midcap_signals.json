@@ -1,6 +1,6 @@
 [
   {
-    "captured_at": "2026-12-11T17:09:17.565558",
+    "captured_at": "2026-12-12T16:05:13.913610",
     "segment": "midcap",
     "source_channel": "ats_jobs",
     "source_type": "error",
@@ -16,7 +16,7 @@
     "notes": "greenhouse fetch error"
   },
   {
-    "captured_at": "2026-12-11T17:09:17.616707",
+    "captured_at": "2026-12-12T16:05:13.980568",
     "segment": "midcap",
     "source_channel": "ats_jobs",
     "source_type": "error",
@@ -32,7 +32,7 @@
     "notes": "greenhouse fetch error"
   },
   {
-    "captured_at": "2026-12-11T17:09:17.660569",
+    "captured_at": "2026-12-12T16:05:14.046500",
     "segment": "midcap",
     "source_channel": "ats_jobs",
     "source_type": "error",
@@ -48,7 +48,7 @@
     "notes": "greenhouse fetch error"
   },
   {
-    "captured_at": "2026-12-11T17:09:17.701777",
+    "captured_at": "2026-12-12T16:05:14.104590",
     "segment": "midcap",
     "source_channel": "ats_jobs",
     "source_type": "error",
@@ -64,7 +64,7 @@
     "notes": "greenhouse fetch error"
   },
   {
-    "captured_at": "2026-12-11T17:09:17.814587",
+    "captured_at": "2026-12-12T16:05:14.168342",
     "segment": "midcap",
     "source_channel": "ats_jobs",
     "source_type": "job_posting",
@@ -85,7 +85,7 @@
     "ai_related": true
   },
   {
-    "captured_at": "2026-12-11T17:09:17.817412",
+    "captured_at": "2026-12-12T16:05:14.170986",
     "segment": "midcap",
     "source_channel": "ats_jobs",
     "source_type": "job_posting",
@@ -105,7 +105,7 @@
     "ai_related": true
   },
   {
-    "captured_at": "2026-12-11T17:09:17.818975",
+    "captured_at": "2026-12-12T16:05:14.172468",
     "segment": "midcap",
     "source_channel": "ats_jobs",
     "source_type": "job_posting",
@@ -125,7 +125,7 @@
     "ai_related": true
   },
   {
-    "captured_at": "2026-12-11T17:09:17.820446",
+    "captured_at": "2026-12-12T16:05:14.173817",
     "segment": "midcap",
     "source_channel": "ats_jobs",
     "source_type": "job_posting",
@@ -145,7 +145,7 @@
     "ai_related": true
   },
   {
-    "captured_at": "2026-12-11T17:09:17.821788",
+    "captured_at": "2026-12-12T16:05:14.175075",
     "segment": "midcap",
     "source_channel": "ats_jobs",
     "source_type": "job_posting",
@@ -165,7 +165,7 @@
     "ai_related": true
   },
   {
-    "captured_at": "2026-12-11T17:09:17.823830",
+    "captured_at": "2026-12-12T16:05:14.177000",
     "segment": "midcap",
     "source_channel": "ats_jobs",
     "source_type": "job_posting",
@@ -185,7 +185,7 @@
     "ai_related": true
   },
   {
-    "captured_at": "2026-12-11T17:09:17.825419",
+    "captured_at": "2026-12-12T16:05:14.178498",
     "segment": "midcap",
     "source_channel": "ats_jobs",
     "source_type": "job_posting",
@@ -207,7 +207,7 @@
     "ai_related": true
   },
   {
-    "captured_at": "2026-12-11T17:09:17.827839",
+    "captured_at": "2026-12-12T16:05:14.180762",
     "segment": "midcap",
     "source_channel": "ats_jobs",
     "source_type": "job_posting",
@@ -227,7 +227,7 @@
     "ai_related": true
   },
   {
-    "captured_at": "2026-12-11T17:09:17.829273",
+    "captured_at": "2026-12-12T16:05:14.182066",
     "segment": "midcap",
     "source_channel": "ats_jobs",
     "source_type": "job_posting",
@@ -247,7 +247,7 @@
     "ai_related": true
   },
   {
-    "captured_at": "2026-12-11T17:09:17.830594",
+    "captured_at": "2026-12-12T16:05:14.183286",
     "segment": "midcap",
     "source_channel": "ats_jobs",
     "source_type": "job_posting",
@@ -268,7 +268,7 @@
     "ai_related": true
   },
   {
-    "captured_at": "2026-12-11T17:09:17.834286",
+    "captured_at": "2026-12-12T16:05:14.186483",
     "segment": "midcap",
     "source_channel": "ats_jobs",
     "source_type": "job_posting",
@@ -288,7 +288,7 @@
     "ai_related": true
   },
   {
-    "captured_at": "2026-12-11T17:09:18.175762",
+    "captured_at": "2026-12-12T16:05:14.285146",
     "segment": "midcap",
     "source_channel": "ats_jobs",
     "source_type": "error",
@@ -304,7 +304,7 @@
     "notes": "lever fetch error"
   },
   {
-    "captured_at": "2026-12-11T17:09:19.377306",
+    "captured_at": "2026-12-12T16:05:14.725724",
     "segment": "midcap",
     "source_channel": "ats_jobs",
     "source_type": "error",
@@ -320,7 +320,7 @@
     "notes": "lever fetch error"
   },
   {
-    "captured_at": "2026-12-11T17:09:19.722530",
+    "captured_at": "2026-12-12T16:05:14.831534",
     "segment": "midcap",
     "source_channel": "ats_jobs",
     "source_type": "error",
@@ -336,7 +336,7 @@
     "notes": "lever fetch error"
   },
   {
-    "captured_at": "2026-12-11T17:09:22.163946",
+    "captured_at": "2026-12-12T16:05:15.322606",
     "segment": "midcap",
     "source_channel": "ats_jobs",
     "source_type": "error",
@@ -352,7 +352,7 @@
     "notes": "lever fetch error"
   },
   {
-    "captured_at": "2026-12-11T17:09:22.508998",
+    "captured_at": "2026-12-12T16:05:15.437698",
     "segment": "midcap",
     "source_channel": "ats_jobs",
     "source_type": "error",
