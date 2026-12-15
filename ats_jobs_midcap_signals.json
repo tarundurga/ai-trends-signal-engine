@@ -1,6 +1,6 @@
 [
   {
-    "captured_at": "2026-12-14T16:22:27.816832",
+    "captured_at": "2026-12-15T20:53:50.245388",
     "segment": "midcap",
     "source_channel": "ats_jobs",
     "source_type": "error",
@@ -16,7 +16,7 @@
     "notes": "greenhouse fetch error"
   },
   {
-    "captured_at": "2026-12-14T16:22:27.897494",
+    "captured_at": "2026-12-15T20:53:50.290182",
     "segment": "midcap",
     "source_channel": "ats_jobs",
     "source_type": "error",
@@ -32,7 +32,7 @@
     "notes": "greenhouse fetch error"
   },
   {
-    "captured_at": "2026-12-14T16:22:28.003951",
+    "captured_at": "2026-12-15T20:53:50.330374",
     "segment": "midcap",
     "source_channel": "ats_jobs",
     "source_type": "error",
@@ -48,7 +48,7 @@
     "notes": "greenhouse fetch error"
   },
   {
-    "captured_at": "2026-12-14T16:22:28.163874",
+    "captured_at": "2026-12-15T20:53:50.374588",
     "segment": "midcap",
     "source_channel": "ats_jobs",
     "source_type": "error",
@@ -64,7 +64,7 @@
     "notes": "greenhouse fetch error"
   },
   {
-    "captured_at": "2026-12-14T16:22:28.291879",
+    "captured_at": "2026-12-15T20:53:50.424110",
     "segment": "midcap",
     "source_channel": "ats_jobs",
     "source_type": "job_posting",
@@ -85,7 +85,7 @@
     "ai_related": true
   },
   {
-    "captured_at": "2026-12-14T16:22:28.293649",
+    "captured_at": "2026-12-15T20:53:50.426971",
     "segment": "midcap",
     "source_channel": "ats_jobs",
     "source_type": "job_posting",
@@ -105,27 +105,7 @@
     "ai_related": true
   },
   {
-    "captured_at": "2026-12-14T16:22:28.294646",
-    "segment": "midcap",
-    "source_channel": "ats_jobs",
-    "source_type": "job_posting",
-    "geo_primary": "India",
-    "india_relevance": "High",
-    "org_name": "Groww",
-    "industry": "",
-    "role_or_skill_hint": "",
-    "title": "Content - Intern",
-    "snippet": "&lt;div&gt;&lt;strong&gt;About Groww:&lt;/strong&gt;&lt;/div&gt; &lt;div&gt;We are a passionate group of people focused on making financial services accessible to every Indian through a multi-product platform. Each day, we help millions of customers take charge of their financial journey. Customer o",
-    "link": "https://job-boards.eu.greenhouse.io/groww/jobs/5049076101",
-    "evidence_weight": 5,
-    "notes": "greenhouse; location=Bengaluru, India; team=Growth; created_at=2026-11-26T07:22:28-05:00",
-    "skill_hits": [
-      "design"
-    ],
-    "ai_related": true
-  },
-  {
-    "captured_at": "2026-12-14T16:22:28.295563",
+    "captured_at": "2026-12-15T20:53:50.428573",
     "segment": "midcap",
     "source_channel": "ats_jobs",
     "source_type": "job_posting",
@@ -145,7 +125,7 @@
     "ai_related": true
   },
   {
-    "captured_at": "2026-12-14T16:22:28.296833",
+    "captured_at": "2026-12-15T20:53:50.430634",
     "segment": "midcap",
     "source_channel": "ats_jobs",
     "source_type": "job_posting",
@@ -165,7 +145,7 @@
     "ai_related": true
   },
   {
-    "captured_at": "2026-12-14T16:22:28.297834",
+    "captured_at": "2026-12-15T20:53:50.432266",
     "segment": "midcap",
     "source_channel": "ats_jobs",
     "source_type": "job_posting",
@@ -187,7 +167,7 @@
     "ai_related": true
   },
   {
-    "captured_at": "2026-12-14T16:22:28.299379",
+    "captured_at": "2026-12-15T20:53:50.434691",
     "segment": "midcap",
     "source_channel": "ats_jobs",
     "source_type": "job_posting",
@@ -207,7 +187,7 @@
     "ai_related": true
   },
   {
-    "captured_at": "2026-12-14T16:22:28.300273",
+    "captured_at": "2026-12-15T20:53:50.436143",
     "segment": "midcap",
     "source_channel": "ats_jobs",
     "source_type": "job_posting",
@@ -227,7 +207,7 @@
     "ai_related": true
   },
   {
-    "captured_at": "2026-12-14T16:22:28.301107",
+    "captured_at": "2026-12-15T20:53:50.437479",
     "segment": "midcap",
     "source_channel": "ats_jobs",
     "source_type": "job_posting",
@@ -248,7 +228,7 @@
     "ai_related": true
   },
   {
-    "captured_at": "2026-12-14T16:22:28.303269",
+    "captured_at": "2026-12-15T20:53:50.440966",
     "segment": "midcap",
     "source_channel": "ats_jobs",
     "source_type": "job_posting",
@@ -268,7 +248,7 @@
     "ai_related": true
   },
   {
-    "captured_at": "2026-12-14T16:22:28.576562",
+    "captured_at": "2026-12-15T20:53:50.885404",
     "segment": "midcap",
     "source_channel": "ats_jobs",
     "source_type": "error",
@@ -284,7 +264,7 @@
     "notes": "lever fetch error"
   },
   {
-    "captured_at": "2026-12-14T16:22:28.828629",
+    "captured_at": "2026-12-15T20:53:52.043097",
     "segment": "midcap",
     "source_channel": "ats_jobs",
     "source_type": "error",
@@ -300,7 +280,7 @@
     "notes": "lever fetch error"
   },
   {
-    "captured_at": "2026-12-14T16:22:29.234187",
+    "captured_at": "2026-12-15T20:53:52.385341",
     "segment": "midcap",
     "source_channel": "ats_jobs",
     "source_type": "error",
@@ -316,7 +296,7 @@
     "notes": "lever fetch error"
   },
   {
-    "captured_at": "2026-12-14T16:22:29.586251",
+    "captured_at": "2026-12-15T20:53:52.708534",
     "segment": "midcap",
     "source_channel": "ats_jobs",
     "source_type": "error",
@@ -332,7 +312,7 @@
     "notes": "lever fetch error"
   },
   {
-    "captured_at": "2026-12-14T16:22:29.872158",
+    "captured_at": "2026-12-15T20:53:53.037099",
     "segment": "midcap",
     "source_channel": "ats_jobs",
     "source_type": "error",
