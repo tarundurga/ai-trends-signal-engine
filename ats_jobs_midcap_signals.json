@@ -1,6 +1,6 @@
 [
   {
-    "captured_at": "2026-12-16T12:53:37.864276",
+    "captured_at": "2026-12-17T07:47:06.121368",
     "segment": "midcap",
     "source_channel": "ats_jobs",
     "source_type": "error",
@@ -16,7 +16,7 @@
     "notes": "greenhouse fetch error"
   },
   {
-    "captured_at": "2026-12-16T12:53:37.920220",
+    "captured_at": "2026-12-17T07:47:06.153839",
     "segment": "midcap",
     "source_channel": "ats_jobs",
     "source_type": "error",
@@ -32,7 +32,7 @@
     "notes": "greenhouse fetch error"
   },
   {
-    "captured_at": "2026-12-16T12:53:37.982403",
+    "captured_at": "2026-12-17T07:47:06.186530",
     "segment": "midcap",
     "source_channel": "ats_jobs",
     "source_type": "error",
@@ -48,7 +48,7 @@
     "notes": "greenhouse fetch error"
   },
   {
-    "captured_at": "2026-12-16T12:53:38.040625",
+    "captured_at": "2026-12-17T07:47:06.219352",
     "segment": "midcap",
     "source_channel": "ats_jobs",
     "source_type": "error",
@@ -64,7 +64,7 @@
     "notes": "greenhouse fetch error"
   },
   {
-    "captured_at": "2026-12-16T12:53:38.105669",
+    "captured_at": "2026-12-17T07:47:06.257740",
     "segment": "midcap",
     "source_channel": "ats_jobs",
     "source_type": "job_posting",
@@ -77,7 +77,7 @@
     "snippet": "&lt;div&gt;&lt;strong&gt;About Groww:&lt;/strong&gt;&lt;/div&gt; &lt;div&gt;We are a passionate group of people focused on making financial services accessible to every Indian through a multi-product platform. Each day, we help millions of customers take charge of their financial journey. Customer o",
     "link": "https://job-boards.eu.greenhouse.io/groww/jobs/4970739101",
     "evidence_weight": 5,
-    "notes": "greenhouse; location=Bengaluru-VTP, India; team=Internal Controls; created_at=2026-09-14T03:52:53-04:00",
+    "notes": "greenhouse; location=Bengaluru-VTP, India; team=Internal Controls; created_at=2026-12-16T11:10:34-05:00",
     "skill_hits": [
       "agents?",
       "design"
@@ -85,7 +85,7 @@
     "ai_related": true
   },
   {
-    "captured_at": "2026-12-16T12:53:38.108613",
+    "captured_at": "2026-12-17T07:47:06.259809",
     "segment": "midcap",
     "source_channel": "ats_jobs",
     "source_type": "job_posting",
@@ -98,14 +98,14 @@
     "snippet": "&lt;div&gt;&lt;strong&gt;About Groww:&lt;/strong&gt;&lt;/div&gt; &lt;div&gt;We are a passionate group of people focused on making financial services accessible to every Indian through a multi-product platform. Each day, we help millions of customers take charge of their financial journey. Customer o",
     "link": "https://job-boards.eu.greenhouse.io/groww/jobs/5079986101",
     "evidence_weight": 5,
-    "notes": "greenhouse; location=Bengaluru, India; team=Risk; created_at=2026-12-16T05:43:45-05:00",
+    "notes": "greenhouse; location=Bengaluru, India; team=Risk; created_at=2026-12-16T11:10:34-05:00",
     "skill_hits": [
       "design"
     ],
     "ai_related": true
   },
   {
-    "captured_at": "2026-12-16T12:53:38.110553",
+    "captured_at": "2026-12-17T07:47:06.261087",
     "segment": "midcap",
     "source_channel": "ats_jobs",
     "source_type": "job_posting",
@@ -118,14 +118,14 @@
     "snippet": "&lt;div&gt;&lt;strong&gt;About Groww:&lt;/strong&gt;&lt;/div&gt; &lt;div&gt;We are a passionate group of people focused on making financial services accessible to every Indian through a multi-product platform. Each day, we help millions of customers take charge of their financial journey. Customer o",
     "link": "https://job-boards.eu.greenhouse.io/groww/jobs/5056757101",
     "evidence_weight": 5,
-    "notes": "greenhouse; location=Bengaluru-VTP, India; team=Growth; created_at=2026-12-02T23:28:34-05:00",
+    "notes": "greenhouse; location=Bengaluru-VTP, India; team=Growth; created_at=2026-12-16T11:10:34-05:00",
     "skill_hits": [
       "design"
     ],
     "ai_related": true
   },
   {
-    "captured_at": "2026-12-16T12:53:38.112215",
+    "captured_at": "2026-12-17T07:47:06.262214",
     "segment": "midcap",
     "source_channel": "ats_jobs",
     "source_type": "job_posting",
@@ -138,14 +138,14 @@
     "snippet": "&lt;div&gt;&lt;strong&gt;About Groww:&lt;/strong&gt;&lt;/div&gt; &lt;div&gt;We are a passionate group of people focused on making financial services accessible to every Indian through a multi-product platform. Each day, we help millions of customers take charge of their financial journey. Customer o",
     "link": "https://job-boards.eu.greenhouse.io/groww/jobs/5000706101",
     "evidence_weight": 5,
-    "notes": "greenhouse; location=Bengaluru, India; team=Growth; created_at=2026-10-09T03:18:37-04:00",
+    "notes": "greenhouse; location=Bengaluru, India; team=Growth; created_at=2026-12-16T11:10:34-05:00",
     "skill_hits": [
       "design"
     ],
     "ai_related": true
   },
   {
-    "captured_at": "2026-12-16T12:53:38.114367",
+    "captured_at": "2026-12-17T07:47:06.263663",
     "segment": "midcap",
     "source_channel": "ats_jobs",
     "source_type": "job_posting",
@@ -158,14 +158,14 @@
     "snippet": "&lt;div&gt;&lt;strong&gt;About Groww:&lt;/strong&gt;&lt;/div&gt; &lt;div&gt;We are a passionate group of people focused on making financial services accessible to every Indian through a multi-product platform. Each day, we help millions of customers take charge of their financial journey. Customer o",
     "link": "https://job-boards.eu.greenhouse.io/groww/jobs/5052631101",
     "evidence_weight": 5,
-    "notes": "greenhouse; location=Bengaluru, India; team=Growth; created_at=2026-12-08T02:05:37-05:00",
+    "notes": "greenhouse; location=Bengaluru, India; team=Growth; created_at=2026-12-16T11:10:34-05:00",
     "skill_hits": [
       "design"
     ],
     "ai_related": true
   },
   {
-    "captured_at": "2026-12-16T12:53:38.116069",
+    "captured_at": "2026-12-17T07:47:06.264796",
     "segment": "midcap",
     "source_channel": "ats_jobs",
     "source_type": "job_posting",
@@ -178,7 +178,7 @@
     "snippet": "&lt;div&gt;&lt;strong&gt;About Groww:&lt;/strong&gt;&lt;/div&gt; &lt;div&gt;We are a passionate group of people focused on making financial services accessible to every Indian through a multi-product platform. Each day, we help millions of customers take charge of their financial journey. Customer o",
     "link": "https://job-boards.eu.greenhouse.io/groww/jobs/5059901101",
     "evidence_weight": 5,
-    "notes": "greenhouse; location=Bengaluru, India; team=Compliance; created_at=2026-12-09T05:17:10-05:00",
+    "notes": "greenhouse; location=Bengaluru, India; team=Compliance; created_at=2026-12-16T11:10:34-05:00",
     "skill_hits": [
       "change management",
       "design",
@@ -187,7 +187,7 @@
     "ai_related": true
   },
   {
-    "captured_at": "2026-12-16T12:53:38.118678",
+    "captured_at": "2026-12-17T07:47:06.266498",
     "segment": "midcap",
     "source_channel": "ats_jobs",
     "source_type": "job_posting",
@@ -200,14 +200,14 @@
     "snippet": "&lt;p&gt;&amp;nbsp;&lt;/p&gt; &lt;div&gt;&lt;strong&gt;About Groww:&lt;/strong&gt;&lt;/div&gt; &lt;div&gt;We are a passionate group of people focused on making financial services accessible to every Indian through a multi-product platform. Each day, we help millions of customers take charge of their",
     "link": "https://job-boards.eu.greenhouse.io/groww/jobs/4714065101",
     "evidence_weight": 5,
-    "notes": "greenhouse; location=Bengaluru-VTP, India; team=Private Wealth ; created_at=2026-10-21T02:58:44-04:00",
+    "notes": "greenhouse; location=Bengaluru-VTP, India; team=Private Wealth ; created_at=2026-12-16T11:10:34-05:00",
     "skill_hits": [
       "design"
     ],
     "ai_related": true
   },
   {
-    "captured_at": "2026-12-16T12:53:38.120196",
+    "captured_at": "2026-12-17T07:47:06.267508",
     "segment": "midcap",
     "source_channel": "ats_jobs",
     "source_type": "job_posting",
@@ -220,14 +220,14 @@
     "snippet": "&lt;div&gt;&lt;strong&gt;About Groww:&lt;/strong&gt;&lt;/div&gt; &lt;div&gt;We are a passionate group of people focused on making financial services accessible to every Indian through a multi-product platform. Each day, we help millions of customers take charge of their financial journey. Customer o",
     "link": "https://job-boards.eu.greenhouse.io/groww/jobs/4714061101",
     "evidence_weight": 5,
-    "notes": "greenhouse; location=Bengaluru-VTP, India; team=Private Wealth ; created_at=2026-10-06T06:31:05-04:00",
+    "notes": "greenhouse; location=Bengaluru-VTP, India; team=Private Wealth ; created_at=2026-12-16T11:10:34-05:00",
     "skill_hits": [
       "design"
     ],
     "ai_related": true
   },
   {
-    "captured_at": "2026-12-16T12:53:38.121604",
+    "captured_at": "2026-12-17T07:47:06.268454",
     "segment": "midcap",
     "source_channel": "ats_jobs",
     "source_type": "job_posting",
@@ -240,7 +240,7 @@
     "snippet": "&lt;div&gt;&lt;strong&gt;About Groww:&lt;/strong&gt;&lt;/div&gt; &lt;div&gt;We are a passionate group of people focused on making financial services accessible to every Indian through a multi-product platform. Each day, we help millions of customers take charge of their financial journey. Customer o",
     "link": "https://job-boards.eu.greenhouse.io/groww/jobs/5042260101",
     "evidence_weight": 5,
-    "notes": "greenhouse; location=Bengaluru-VTP, India; team=Business; created_at=2026-11-25T01:02:20-05:00",
+    "notes": "greenhouse; location=Bengaluru-VTP, India; team=Business; created_at=2026-12-16T11:10:34-05:00",
     "skill_hits": [
       "design",
       "governance"
@@ -248,7 +248,7 @@
     "ai_related": true
   },
   {
-    "captured_at": "2026-12-16T12:53:38.125326",
+    "captured_at": "2026-12-17T07:47:06.270929",
     "segment": "midcap",
     "source_channel": "ats_jobs",
     "source_type": "job_posting",
@@ -261,14 +261,14 @@
     "snippet": "&lt;div&gt;&lt;strong&gt;About Groww:&lt;/strong&gt;&lt;/div&gt; &lt;div&gt;We are a passionate group of people focused on making financial services accessible to every Indian through a multi-product platform. Each day, we help millions of customers take charge of their financial journey. Customer o",
     "link": "https://job-boards.eu.greenhouse.io/groww/jobs/5048922101",
     "evidence_weight": 5,
-    "notes": "greenhouse; location=Mumbai, India; team=Compliance; created_at=2026-12-08T02:36:54-05:00",
+    "notes": "greenhouse; location=Mumbai, India; team=Compliance; created_at=2026-12-16T11:10:34-05:00",
     "skill_hits": [
       "design"
     ],
     "ai_related": true
   },
   {
-    "captured_at": "2026-12-16T12:53:38.753228",
+    "captured_at": "2026-12-17T07:47:06.534093",
     "segment": "midcap",
     "source_channel": "ats_jobs",
     "source_type": "error",
@@ -284,7 +284,7 @@
     "notes": "lever fetch error"
   },
   {
-    "captured_at": "2026-12-16T12:53:39.244567",
+    "captured_at": "2026-12-17T07:47:06.814308",
     "segment": "midcap",
     "source_channel": "ats_jobs",
     "source_type": "error",
@@ -300,7 +300,7 @@
     "notes": "lever fetch error"
   },
   {
-    "captured_at": "2026-12-16T12:53:54.116919",
+    "captured_at": "2026-12-17T07:47:07.049283",
     "segment": "midcap",
     "source_channel": "ats_jobs",
     "source_type": "error",
@@ -316,7 +316,7 @@
     "notes": "lever fetch error"
   },
   {
-    "captured_at": "2026-12-16T12:53:54.394276",
+    "captured_at": "2026-12-17T07:47:10.076539",
     "segment": "midcap",
     "source_channel": "ats_jobs",
     "source_type": "error",
@@ -332,7 +332,7 @@
     "notes": "lever fetch error"
   },
   {
-    "captured_at": "2026-12-16T12:53:54.665345",
+    "captured_at": "2026-12-17T07:47:10.361328",
     "segment": "midcap",
     "source_channel": "ats_jobs",
     "source_type": "error",
