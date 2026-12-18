@@ -1,6 +1,6 @@
 [
   {
-    "captured_at": "2026-12-17T07:47:06.121368",
+    "captured_at": "2026-12-18T07:14:28.031522",
     "segment": "midcap",
     "source_channel": "ats_jobs",
     "source_type": "error",
@@ -16,7 +16,7 @@
     "notes": "greenhouse fetch error"
   },
   {
-    "captured_at": "2026-12-17T07:47:06.153839",
+    "captured_at": "2026-12-18T07:14:28.093422",
     "segment": "midcap",
     "source_channel": "ats_jobs",
     "source_type": "error",
@@ -32,7 +32,7 @@
     "notes": "greenhouse fetch error"
   },
   {
-    "captured_at": "2026-12-17T07:47:06.186530",
+    "captured_at": "2026-12-18T07:14:28.132111",
     "segment": "midcap",
     "source_channel": "ats_jobs",
     "source_type": "error",
@@ -48,7 +48,7 @@
     "notes": "greenhouse fetch error"
   },
   {
-    "captured_at": "2026-12-17T07:47:06.219352",
+    "captured_at": "2026-12-18T07:14:28.176361",
     "segment": "midcap",
     "source_channel": "ats_jobs",
     "source_type": "error",
@@ -64,7 +64,7 @@
     "notes": "greenhouse fetch error"
   },
   {
-    "captured_at": "2026-12-17T07:47:06.257740",
+    "captured_at": "2026-12-18T07:14:28.227071",
     "segment": "midcap",
     "source_channel": "ats_jobs",
     "source_type": "job_posting",
@@ -85,7 +85,7 @@
     "ai_related": true
   },
   {
-    "captured_at": "2026-12-17T07:47:06.259809",
+    "captured_at": "2026-12-18T07:14:28.230148",
     "segment": "midcap",
     "source_channel": "ats_jobs",
     "source_type": "job_posting",
@@ -105,7 +105,7 @@
     "ai_related": true
   },
   {
-    "captured_at": "2026-12-17T07:47:06.261087",
+    "captured_at": "2026-12-18T07:14:28.232026",
     "segment": "midcap",
     "source_channel": "ats_jobs",
     "source_type": "job_posting",
@@ -125,7 +125,7 @@
     "ai_related": true
   },
   {
-    "captured_at": "2026-12-17T07:47:06.262214",
+    "captured_at": "2026-12-18T07:14:28.233594",
     "segment": "midcap",
     "source_channel": "ats_jobs",
     "source_type": "job_posting",
@@ -145,7 +145,7 @@
     "ai_related": true
   },
   {
-    "captured_at": "2026-12-17T07:47:06.263663",
+    "captured_at": "2026-12-18T07:14:28.235649",
     "segment": "midcap",
     "source_channel": "ats_jobs",
     "source_type": "job_posting",
@@ -165,7 +165,7 @@
     "ai_related": true
   },
   {
-    "captured_at": "2026-12-17T07:47:06.264796",
+    "captured_at": "2026-12-18T07:14:28.237261",
     "segment": "midcap",
     "source_channel": "ats_jobs",
     "source_type": "job_posting",
@@ -187,7 +187,7 @@
     "ai_related": true
   },
   {
-    "captured_at": "2026-12-17T07:47:06.266498",
+    "captured_at": "2026-12-18T07:14:28.239824",
     "segment": "midcap",
     "source_channel": "ats_jobs",
     "source_type": "job_posting",
@@ -207,7 +207,7 @@
     "ai_related": true
   },
   {
-    "captured_at": "2026-12-17T07:47:06.267508",
+    "captured_at": "2026-12-18T07:14:28.241268",
     "segment": "midcap",
     "source_channel": "ats_jobs",
     "source_type": "job_posting",
@@ -227,7 +227,30 @@
     "ai_related": true
   },
   {
-    "captured_at": "2026-12-17T07:47:06.268454",
+    "captured_at": "2026-12-18T07:14:28.242715",
+    "segment": "midcap",
+    "source_channel": "ats_jobs",
+    "source_type": "job_posting",
+    "geo_primary": "India",
+    "india_relevance": "High",
+    "org_name": "Groww",
+    "industry": "",
+    "role_or_skill_hint": "",
+    "title": "Senior Associate - Internal Audit",
+    "snippet": "&lt;div&gt;&lt;strong&gt;About Groww:&lt;/strong&gt;&lt;/div&gt; &lt;div&gt;We are a passionate group of people focused on making financial services accessible to every Indian through a multi-product platform. Each day, we help millions of customers take charge of their financial journey. Customer o",
+    "link": "https://job-boards.eu.greenhouse.io/groww/jobs/5080412101",
+    "evidence_weight": 5,
+    "notes": "greenhouse; location=Bengaluru, India; team=Internal Controls; created_at=2026-12-17T07:09:08-05:00",
+    "skill_hits": [
+      "agents?",
+      "change management",
+      "design",
+      "governance"
+    ],
+    "ai_related": true
+  },
+  {
+    "captured_at": "2026-12-18T07:14:28.246834",
     "segment": "midcap",
     "source_channel": "ats_jobs",
     "source_type": "job_posting",
@@ -248,27 +271,7 @@
     "ai_related": true
   },
   {
-    "captured_at": "2026-12-17T07:47:06.270929",
-    "segment": "midcap",
-    "source_channel": "ats_jobs",
-    "source_type": "job_posting",
-    "geo_primary": "India",
-    "india_relevance": "High",
-    "org_name": "Groww",
-    "industry": "",
-    "role_or_skill_hint": "",
-    "title": "Surveillance Associate",
-    "snippet": "&lt;div&gt;&lt;strong&gt;About Groww:&lt;/strong&gt;&lt;/div&gt; &lt;div&gt;We are a passionate group of people focused on making financial services accessible to every Indian through a multi-product platform. Each day, we help millions of customers take charge of their financial journey. Customer o",
-    "link": "https://job-boards.eu.greenhouse.io/groww/jobs/5048922101",
-    "evidence_weight": 5,
-    "notes": "greenhouse; location=Mumbai, India; team=Compliance; created_at=2026-12-16T11:10:34-05:00",
-    "skill_hits": [
-      "design"
-    ],
-    "ai_related": true
-  },
-  {
-    "captured_at": "2026-12-17T07:47:06.534093",
+    "captured_at": "2026-12-18T07:14:28.592000",
     "segment": "midcap",
     "source_channel": "ats_jobs",
     "source_type": "error",
@@ -284,7 +287,7 @@
     "notes": "lever fetch error"
   },
   {
-    "captured_at": "2026-12-17T07:47:06.814308",
+    "captured_at": "2026-12-18T07:14:29.005130",
     "segment": "midcap",
     "source_channel": "ats_jobs",
     "source_type": "error",
@@ -300,7 +303,7 @@
     "notes": "lever fetch error"
   },
   {
-    "captured_at": "2026-12-17T07:47:07.049283",
+    "captured_at": "2026-12-18T07:14:29.335261",
     "segment": "midcap",
     "source_channel": "ats_jobs",
     "source_type": "error",
@@ -316,7 +319,7 @@
     "notes": "lever fetch error"
   },
   {
-    "captured_at": "2026-12-17T07:47:10.076539",
+    "captured_at": "2026-12-18T07:14:30.824269",
     "segment": "midcap",
     "source_channel": "ats_jobs",
     "source_type": "error",
@@ -332,7 +335,7 @@
     "notes": "lever fetch error"
   },
   {
-    "captured_at": "2026-12-17T07:47:10.361328",
+    "captured_at": "2026-12-18T07:14:31.188151",
     "segment": "midcap",
     "source_channel": "ats_jobs",
     "source_type": "error",
