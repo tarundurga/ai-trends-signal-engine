@@ -1,6 +1,6 @@
 [
   {
-    "captured_at": "2026-12-24T07:53:20.799983",
+    "captured_at": "2026-12-25T08:07:10.210625",
     "segment": "largecap",
     "source_channel": "ats_jobs",
     "source_type": "error",
@@ -16,7 +16,7 @@
     "notes": "greenhouse fetch error"
   },
   {
-    "captured_at": "2026-12-24T07:53:20.905470",
+    "captured_at": "2026-12-25T08:07:10.366350",
     "segment": "largecap",
     "source_channel": "ats_jobs",
     "source_type": "error",
@@ -32,7 +32,7 @@
     "notes": "greenhouse fetch error"
   },
   {
-    "captured_at": "2026-12-24T07:53:21.010259",
+    "captured_at": "2026-12-25T08:07:10.478909",
     "segment": "largecap",
     "source_channel": "ats_jobs",
     "source_type": "error",
@@ -48,7 +48,7 @@
     "notes": "greenhouse fetch error"
   },
   {
-    "captured_at": "2026-12-24T07:53:21.117228",
+    "captured_at": "2026-12-25T08:07:10.613935",
     "segment": "largecap",
     "source_channel": "ats_jobs",
     "source_type": "error",
@@ -64,7 +64,7 @@
     "notes": "greenhouse fetch error"
   },
   {
-    "captured_at": "2026-12-24T07:53:21.225292",
+    "captured_at": "2026-12-25T08:07:10.812659",
     "segment": "largecap",
     "source_channel": "ats_jobs",
     "source_type": "error",
@@ -80,7 +80,7 @@
     "notes": "greenhouse fetch error"
   },
   {
-    "captured_at": "2026-12-24T07:53:21.512040",
+    "captured_at": "2026-12-25T08:07:11.734260",
     "segment": "largecap",
     "source_channel": "ats_jobs",
     "source_type": "error",
@@ -96,7 +96,7 @@
     "notes": "lever fetch error"
   },
   {
-    "captured_at": "2026-12-24T07:53:22.071066",
+    "captured_at": "2026-12-25T08:07:11.980375",
     "segment": "largecap",
     "source_channel": "ats_jobs",
     "source_type": "error",
@@ -112,7 +112,7 @@
     "notes": "lever fetch error"
   },
   {
-    "captured_at": "2026-12-24T07:53:22.291036",
+    "captured_at": "2026-12-25T08:07:12.222009",
     "segment": "largecap",
     "source_channel": "ats_jobs",
     "source_type": "error",
@@ -128,7 +128,7 @@
     "notes": "lever fetch error"
   },
   {
-    "captured_at": "2026-12-24T07:53:22.592012",
+    "captured_at": "2026-12-25T08:07:12.512014",
     "segment": "largecap",
     "source_channel": "ats_jobs",
     "source_type": "error",
@@ -144,7 +144,7 @@
     "notes": "lever fetch error"
   },
   {
-    "captured_at": "2026-12-24T07:53:22.845321",
+    "captured_at": "2026-12-25T08:07:12.907934",
     "segment": "largecap",
     "source_channel": "ats_jobs",
     "source_type": "error",
